@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Abishek623/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Abishek623/leetcode/tree/master/0342-power-of-four) |
 | [0412-fizz-buzz](https://github.com/Abishek623/leetcode/tree/master/0412-fizz-buzz) |
+| [0781-rabbits-in-forest](https://github.com/Abishek623/leetcode/tree/master/0781-rabbits-in-forest) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Abishek623/leetcode/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/Abishek623/leetcode/tree/master/2235-add-two-integers) |
 | [2544-alternating-digit-sum](https://github.com/Abishek623/leetcode/tree/master/2544-alternating-digit-sum) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Abishek623/leetcode/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abishek623/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Abishek623/leetcode/tree/master/0496-next-greater-element-i) |
+| [0781-rabbits-in-forest](https://github.com/Abishek623/leetcode/tree/master/0781-rabbits-in-forest) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Abishek623/leetcode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1748-sum-of-unique-elements](https://github.com/Abishek623/leetcode/tree/master/1748-sum-of-unique-elements) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Abishek623/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -103,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/Abishek623/leetcode/tree/master/0134-gas-station) |
 | [0409-longest-palindrome](https://github.com/Abishek623/leetcode/tree/master/0409-longest-palindrome) |
 | [0561-array-partition](https://github.com/Abishek623/leetcode/tree/master/0561-array-partition) |
+| [0781-rabbits-in-forest](https://github.com/Abishek623/leetcode/tree/master/0781-rabbits-in-forest) |
 ## Linked List
 |  |
 | ------- |
@@ -229,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Abishek623/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0733-flood-fill](https://github.com/Abishek623/leetcode/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Abishek623/leetcode/tree/master/0739-daily-temperatures) |
+| [0781-rabbits-in-forest](https://github.com/Abishek623/leetcode/tree/master/0781-rabbits-in-forest) |
 | [0867-transpose-matrix](https://github.com/Abishek623/leetcode/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/Abishek623/leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Abishek623/leetcode/tree/master/0977-squares-of-a-sorted-array) |
