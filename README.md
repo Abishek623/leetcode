@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/Abishek623/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Abishek623/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/Abishek623/leetcode/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/Abishek623/leetcode/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/Abishek623/leetcode/tree/master/0739-daily-temperatures) |
 ## Recursion
 |  |
@@ -256,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Abishek623/leetcode/tree/master/0496-next-greater-element-i) |
 | [0561-array-partition](https://github.com/Abishek623/leetcode/tree/master/0561-array-partition) |
 | [0643-maximum-average-subarray-i](https://github.com/Abishek623/leetcode/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/Abishek623/leetcode/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/Abishek623/leetcode/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/Abishek623/leetcode/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/Abishek623/leetcode/tree/master/0739-daily-temperatures) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Abishek623/leetcode/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/Abishek623/leetcode/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/Abishek623/leetcode/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/Abishek623/leetcode/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/Abishek623/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Abishek623/leetcode/tree/master/1929-concatenation-of-array) |
