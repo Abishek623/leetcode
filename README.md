@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Abishek623/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/Abishek623/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Abishek623/leetcode/tree/master/0058-length-of-last-word) |
+| [0139-word-break](https://github.com/Abishek623/leetcode/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/Abishek623/leetcode/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/Abishek623/leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Abishek623/leetcode/tree/master/0387-first-unique-character-in-a-string) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Abishek623/leetcode/tree/master/0055-jump-game) |
 | [0120-triangle](https://github.com/Abishek623/leetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Abishek623/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/Abishek623/leetcode/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/Abishek623/leetcode/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/Abishek623/leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Abishek623/leetcode/tree/master/0392-is-subsequence) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Abishek623/leetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/Abishek623/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Abishek623/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0139-word-break](https://github.com/Abishek623/leetcode/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Abishek623/leetcode/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/Abishek623/leetcode/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Abishek623/leetcode/tree/master/0202-happy-number) |
@@ -230,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/Abishek623/leetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Abishek623/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/Abishek623/leetcode/tree/master/0134-gas-station) |
+| [0139-word-break](https://github.com/Abishek623/leetcode/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/Abishek623/leetcode/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/Abishek623/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Abishek623/leetcode/tree/master/0200-number-of-islands) |
@@ -471,4 +475,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Abishek623/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Trie
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Abishek623/leetcode/tree/master/0139-word-break) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Abishek623/leetcode/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Abishek623/leetcode/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
