@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Abishek623/leetcode/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/Abishek623/leetcode/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/Abishek623/leetcode/tree/master/0412-fizz-buzz) |
+| [0420-strong-password-checker](https://github.com/Abishek623/leetcode/tree/master/0420-strong-password-checker) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Abishek623/leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0520-detect-capital](https://github.com/Abishek623/leetcode/tree/master/0520-detect-capital) |
 | [1447-simplified-fractions](https://github.com/Abishek623/leetcode/tree/master/1447-simplified-fractions) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Abishek623/leetcode/tree/master/0055-jump-game) |
 | [0134-gas-station](https://github.com/Abishek623/leetcode/tree/master/0134-gas-station) |
 | [0409-longest-palindrome](https://github.com/Abishek623/leetcode/tree/master/0409-longest-palindrome) |
+| [0420-strong-password-checker](https://github.com/Abishek623/leetcode/tree/master/0420-strong-password-checker) |
 | [0561-array-partition](https://github.com/Abishek623/leetcode/tree/master/0561-array-partition) |
 | [0781-rabbits-in-forest](https://github.com/Abishek623/leetcode/tree/master/0781-rabbits-in-forest) |
 ## Linked List
@@ -415,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Abishek623/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Abishek623/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/Abishek623/leetcode/tree/master/0355-design-twitter) |
+| [0420-strong-password-checker](https://github.com/Abishek623/leetcode/tree/master/0420-strong-password-checker) |
 | [0743-network-delay-time](https://github.com/Abishek623/leetcode/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/Abishek623/leetcode/tree/master/1514-path-with-maximum-probability) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Abishek623/leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
